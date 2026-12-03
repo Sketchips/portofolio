@@ -1,6 +1,6 @@
 "use client";
 
-import { SKILL_GROUPS, CERTIFICATIONS } from "@/data/portfolio-data";
+import { SKILL_GROUPS, CERTIFICATIONS } from "@/data/portfolio-content";
 
 export default function Skills() {
   return (
@@ -70,7 +70,7 @@ export default function Skills() {
                 Certification
               </span>
               <h3 className="mt-2 font-serif text-2xl sm:text-3xl font-black uppercase tracking-tight text-[#111111]">
-                {CERTIFICATIONS[0].title}
+                Certifications
               </h3>
               <p className="font-mono text-xs text-[#555555] mt-0.5">
                 Issued by MikroTik Ltd. · 2026 · International Network Certification
@@ -78,22 +78,22 @@ export default function Skills() {
             </div>
 
             <div className="shrink-0 border-2 border-[#111111] bg-[#fbf8f1] px-4 py-2 font-mono text-xs font-bold shadow-[2px_2px_0px_#111111]">
-              <span className="text-[#15803d]">MTCNA CERTIFIED (2026)</span>
+              <span className="text-[#15803d]">{CERTIFICATIONS.length} CERTIFICATIONS</span>
             </div>
           </div>
 
           <p className="mt-4 font-sans text-xs sm:text-sm text-[#333333] leading-relaxed max-w-4xl">
-            Official certification covering MikroTik RouterOS basics: routing, firewall NAT, queues, and basic network troubleshooting.
+            Certifications include data analysis, JavaScript programming, network fundamentals, and multimedia design.
           </p>
 
           <div className="mt-4 flex flex-wrap gap-2 pt-2 border-t border-[#111111]/20 font-mono text-xs">
-            <span className="font-bold text-[#111111] py-1">Exam Topics</span>
-            {CERTIFICATIONS[0].skills.map((s) => (
+            <span className="font-bold text-[#111111] py-1">Included</span>
+            {CERTIFICATIONS.map((certification) => (
               <span
-                key={s}
+                key={certification.title}
                 className="border border-[#111111] bg-[#fbf8f1] px-2.5 py-1 font-semibold text-[#111111]"
               >
-                {s}
+                {certification.title}
               </span>
             ))}
           </div>

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { PERSONAL_INFO } from "@/data/portfolio-data";
+import { PERSONAL_INFO } from "@/data/portfolio-content";
 import { Check, Copy, ArrowUpRight, Menu, X, Printer } from "lucide-react";
 
 export default function Navbar() {
@@ -51,7 +51,7 @@ export default function Navbar() {
 
             <div className="flex items-center gap-1">
               <span className="inline-block h-1.5 w-1.5 rounded-full bg-[#f0b457] animate-pulse" />
-              <span className="font-bold text-[#f0b457] text-[10px]">AVAILABLE NOW</span>
+              <span className="font-bold text-[#f0b457] text-[10px]">OPEN TO REMOTE WORK</span>
             </div>
           </div>
         </div>
@@ -68,7 +68,7 @@ export default function Navbar() {
             Portfolio
           </span>
           <span className="block font-mono text-[10px] uppercase tracking-[0.2em] text-[#666666] mt-0.5">
-            Software Engineer
+            Software Engineer (Full Stack &amp; AI)
           </span>
         </a>
 

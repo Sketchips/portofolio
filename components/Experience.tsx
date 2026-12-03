@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { EXPERIENCES, RECRUITER_FAQS } from "@/data/portfolio-data";
+import { CERTIFICATIONS, EXPERIENCES, RECRUITER_FAQS } from "@/data/portfolio-content";
 import { ChevronDown } from "lucide-react";
 
 export default function Experience() {
@@ -23,12 +23,12 @@ export default function Experience() {
             Experience &amp; Projects
           </h2>
           <p className="mt-2 font-serif text-base sm:text-lg italic text-[#444444] max-w-2xl">
-            Internship experience and contributions to team projects.
+            Experience from freelance work, internships, and team projects.
           </p>
         </div>
 
-        <div id="education" className="mt-8 scroll-mt-20">
-          <article className="paper-lift border-2 border-[#111111] bg-[#fbf8f1] p-6 sm:p-8 shadow-[5px_5px_0px_#111111]">
+        <div id="education" className="mt-8 grid gap-6 scroll-mt-20 md:grid-cols-2">
+          <article className="paper-lift border-2 border-[#111111] bg-[#fbf8f1] p-6 shadow-[5px_5px_0px_#111111]">
             <div className="flex flex-col gap-3 border-b border-[#111111] pb-4 sm:flex-row sm:items-end sm:justify-between">
               <div>
                 <span className="font-mono text-xs font-bold uppercase text-[#991b1b]">
@@ -46,9 +46,17 @@ export default function Experience() {
                 <span className="mt-1 block font-bold text-[#15803d]">GPA 3.73 / 4.00</span>
               </div>
             </div>
-            <p className="mt-4 text-sm leading-relaxed text-[#333333] sm:text-base">
-              Studied software development, databases, web application development, and applied computing through individual and team projects.
-            </p>
+          </article>
+          <article className="paper-lift border-2 border-[#111111] bg-[#fbf8f1] p-6 shadow-[5px_5px_0px_#111111]">
+            <span className="font-mono text-xs font-bold uppercase text-[#991b1b]">Certifications</span>
+            <div className="mt-3 space-y-3">
+              {CERTIFICATIONS.map((certification) => (
+                <div key={certification.title} className="border-b border-[#111111]/20 pb-3 last:border-b-0 last:pb-0">
+                  <p className="font-serif text-base font-bold text-[#111111]">{certification.title}</p>
+                  <p className="font-mono text-xs text-[#555555]">{certification.issuer}, {certification.year}</p>
+                </div>
+              ))}
+            </div>
           </article>
         </div>
 
@@ -82,7 +90,7 @@ export default function Experience() {
                 {exp.summary}
               </p>
 
-              <div className="mt-4 border-t border-b border-[#111111]/20 py-4">
+              {exp.tasks.length > 0 && <div className="mt-4 border-t border-b border-[#111111]/20 py-4">
                 <span className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#111111] block mb-2">
                   Responsibilities &amp; Contributions
                 </span>
@@ -94,9 +102,9 @@ export default function Experience() {
                     </li>
                   ))}
                 </ul>
-              </div>
+              </div>}
 
-              <div className="mt-4 flex flex-wrap items-center gap-1.5 font-mono text-xs pt-1">
+              {exp.techStack.length > 0 && <div className="mt-4 flex flex-wrap items-center gap-1.5 font-mono text-xs pt-1">
                 <span className="font-bold text-[#111111] mr-1">Stack</span>
                 {exp.techStack.map((tech) => (
                   <span
@@ -106,7 +114,7 @@ export default function Experience() {
                     {tech}
                   </span>
                 ))}
-              </div>
+              </div>}
             </article>
           ))}
         </div>

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { PERSONAL_INFO } from "@/data/portfolio-data";
+import { PERSONAL_INFO } from "@/data/portfolio-content";
 import { Check, Copy, Mail, ArrowUpRight } from "lucide-react";
 import { GithubIcon } from "@/components/Icons";
 
@@ -26,7 +26,7 @@ export default function Contact() {
               Contact Me
             </h2>
             <p className="mt-2 font-serif text-base sm:text-lg italic text-[#444444] max-w-2xl">
-              Open to software engineering roles focused on full stack development and AI integration.
+              Open to remote internships and part-time roles as a Software Engineer (Full Stack &amp; AI).
             </p>
           </div>
 
@@ -42,15 +42,15 @@ export default function Contact() {
                 <p className="text-[#666666] text-[10px] uppercase tracking-widest mb-1">Location</p>
                 <p className="font-bold text-[#111111] text-base">Semarang, Central Java, Indonesia</p>
                 <p className="text-[11px] text-[#555555] mt-0.5">
-                  Open to on-site, hybrid, or remote.
+                  Open to remote internships and part-time roles.
                 </p>
               </div>
 
               <div className="border border-[#111111] bg-[#f4eee1] p-4 shadow-[2px_2px_0px_#111111]">
                 <p className="text-[#666666] text-[10px] uppercase tracking-widest mb-1">Availability</p>
-                <p className="font-bold text-[#991b1b] text-base">Immediately Available</p>
+                <p className="font-bold text-[#991b1b] text-base">Open to remote work</p>
                 <p className="text-[11px] text-[#555555] mt-0.5">
-                  Available for technical assessments and interviews anytime.
+                  Currently in an onsite internship program until 15 May 2027.
                 </p>
               </div>
             </div>
@@ -116,6 +116,14 @@ export default function Contact() {
                   className="whitespace-nowrap flex items-center justify-center gap-2 border-2 border-[#111111] bg-[#fbf8f1] py-3 text-center font-bold text-[#111111] shadow-[3px_3px_0px_#111111] hover:bg-[#eee6d3] active:translate-x-0.5 active:translate-y-0.5 transition-transform"
                 >
                   <span>LINKEDIN</span>
+                </a>
+
+                {/* TODO-VERIFY: Add public/CV_Muhamad_Ariel_Gunawan.pdf before publishing this link. */}
+                <a
+                  href="/CV_Muhamad_Ariel_Gunawan.pdf"
+                  className="whitespace-nowrap flex items-center justify-center gap-2 border-2 border-[#111111] bg-[#fbf8f1] py-3 text-center font-bold text-[#111111] shadow-[3px_3px_0px_#111111] hover:bg-[#eee6d3] active:translate-x-0.5 active:translate-y-0.5 transition-transform"
+                >
+                  <span>DOWNLOAD CV</span>
                 </a>
               </div>
             </div>

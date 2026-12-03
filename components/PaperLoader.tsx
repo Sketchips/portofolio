@@ -95,13 +95,13 @@ export default function PaperLoader() {
             {/* masthead */}
             <div className="text-center">
               <p className="font-mono text-[9px] uppercase tracking-[0.3em] text-[#888] mb-1">
-                Software Development Portfolio
+                Software Engineer (Full Stack &amp; AI) Portfolio
               </p>
               <h1 className="font-serif text-3xl sm:text-5xl font-black uppercase tracking-tight leading-none text-[#111]">
                 Muhamad Ariel Gunawan
               </h1>
               <div className="mt-2 mx-auto inline-block border-t border-b border-[#111] py-1 font-mono text-[10px] sm:text-[11px] font-bold text-[#111] px-4">
-                Software Engineer · Laravel, Next.js &amp; Python
+                Software Engineer (Full Stack &amp; AI), Laravel, Next.js &amp; Python
               </div>
             </div>
 

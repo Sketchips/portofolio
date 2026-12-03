@@ -9,32 +9,38 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Software Engineer | Muhamad Ariel Gunawan",
+  title: "Software Engineer (Full Stack & AI) | Muhamad Ariel Gunawan",
   description:
-    "Portfolio Muhamad Ariel Gunawan, Software Engineer focused on full stack web development and AI integration.",
+    "Portfolio of Muhamad Ariel Gunawan, a Software Engineer (Full Stack & AI) focused on web development and AI integration.",
   keywords: [
     "Muhamad Ariel Gunawan",
     "Ariel Gunawan",
     "sketchips",
-    "Software Engineer",
-    "Python AI Integration",
+    "Software Engineer (Full Stack & AI)",
+    "Python",
+    "AI Integration",
     "Next.js Developer",
     "Backend Developer",
     "RESTful API",
     "PostgreSQL",
     "AI Integration",
-    "Web Developer Semarang",
+    "Web Developer",
   ],
   authors: [{ name: "Muhamad Ariel Gunawan", url: "https://github.com/sketchips" }],
   creator: "Muhamad Ariel Gunawan",
   openGraph: {
     type: "website",
-    locale: "id_ID",
+    locale: "en_US",
     url: "https://sketchips.github.io",
-    title: "Software Engineer",
+    title: "Software Engineer (Full Stack & AI)",
     description:
-      "Software Engineer dengan keahlian Laravel, Next.js, React, Python, dan AI integration.",
+      "Software Engineer (Full Stack & AI) portfolio featuring Laravel, Next.js, React, Python, and AI integration.",
     siteName: "Portfolio Muhamad Ariel Gunawan",
+  },
+  twitter: {
+    card: "summary",
+    title: "Software Engineer (Full Stack & AI)",
+    description: "Laravel, Next.js, React, Python, and AI integration portfolio.",
   },
   icons: {
     icon: "/favicon.svg",
@@ -47,7 +53,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="id" className="scroll-smooth">
+    <html lang="en" className="scroll-smooth">
       <body className="min-h-screen flex flex-col bg-[#fbf8f1] text-[#111111] selection:bg-[#111111] selection:text-[#fbf8f1]">
         {children}
       </body>

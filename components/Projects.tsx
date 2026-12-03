@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { PROJECTS } from "@/data/portfolio-data";
+import { PROJECTS } from "@/data/portfolio-content";
 import { ChevronDown, ChevronUp } from "lucide-react";
 
 export default function Projects() {
@@ -40,7 +40,7 @@ export default function Projects() {
           {/* Tab Filters */}
           <div className="flex flex-wrap items-center gap-1 border-2 border-[#111111] bg-[#fbf8f1] p-1 font-mono text-xs font-bold shrink-0">
             {[
-              { id: "all", label: "ALL PROJECTS" },
+              { id: "all", label: "ALL" },
               { id: "fullstack", label: "FULL STACK" },
               { id: "backend", label: "BACKEND & API" },
               { id: "ai", label: "AI & ML" },

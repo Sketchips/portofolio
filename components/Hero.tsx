@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { PERSONAL_INFO } from "@/data/portfolio-data";
+import { PERSONAL_INFO } from "@/data/portfolio-content";
 import { Check, Copy, ArrowUpRight, Mail } from "lucide-react";
 import { GithubIcon } from "@/components/Icons";
 
@@ -21,7 +21,7 @@ export default function Hero() {
         {/* Editorial Masthead */}
         <div className="text-center border-b-4 border-[#111111] pb-4">
           <p className="font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.3em] text-[#555555]">
-            Software Engineer · Semarang, Indonesia
+            Software Engineer (Full Stack &amp; AI), Semarang, Indonesia
           </p>
           <h1 className="mt-1 font-serif text-4xl sm:text-6xl md:text-7xl font-black tracking-tight text-[#111111] uppercase leading-none">
             Muhamad Ariel<br className="hidden sm:block" /> Gunawan
@@ -41,7 +41,7 @@ export default function Hero() {
         <div className="flex flex-wrap items-center justify-between border-b border-[#111111]/30 py-1.5 font-mono text-[10px] text-[#666666]">
           <span>Semarang · Central Java · Indonesia</span>
           <span className="hidden sm:inline">Software Development Portfolio</span>
-          <span className="font-bold text-[#111111]">STATUS: Immediately Available</span>
+          <span className="font-bold text-[#111111]">STATUS: Open to remote work</span>
         </div>
 
         {/* Front Page: Lead Story + Dossier */}
@@ -54,7 +54,7 @@ export default function Hero() {
             </span>
 
             <h2 className="mt-3 font-serif text-2xl sm:text-3xl md:text-4xl font-black leading-[1.1] tracking-tight text-[#111111]">
-              Building Web Systems from Database Schema to Production-Ready UI
+              Software Engineer (Full Stack &amp; AI)
             </h2>
 
             <p className="mt-3 font-serif text-base sm:text-lg italic font-normal leading-relaxed text-justify text-[#444444]">
@@ -63,11 +63,7 @@ export default function Hero() {
 
             <div className="mt-5 space-y-4 text-justify text-sm sm:text-base leading-relaxed text-[#222222]">
               <p className="drop-cap">
-                <strong>Semarang</strong>, I&apos;m a Software Engineer who works across the stack by designing relational database schemas, building RESTful APIs with authentication, and connecting them to responsive Next.js or React interfaces that work across all devices.
-              </p>
-
-              <p>
-                My internship at <strong>Badan Riset dan Inovasi Daerah (BRIDA) Kota Semarang</strong> involved maintaining the official website and helping develop and deploy an Open Journal Systems website in a testing environment using Docker, GitHub, and SQL.
+                I build web applications with Laravel, Next.js, and React, and I work with AI features such as LLM and speech-to-text APIs. My experience comes from team projects, a web developer internship at BRIDA Kota Semarang, and freelance work.
               </p>
             </div>
 
@@ -137,17 +133,17 @@ export default function Hero() {
 
                 <div className="bg-[#fee2e2] border border-[#991b1b]/30 px-3 py-2">
                   <p className="text-[9px] uppercase tracking-widest text-[#888] mb-0.5">Availability</p>
-                  <p className="font-bold text-[#991b1b]">Immediately Available</p>
+                  <p className="font-bold text-[#991b1b]">Open to remote internships and part-time roles</p>
                 </div>
 
                 <div className="bg-[#f4eee1] border border-[#111111]/20 px-3 py-2">
                   <p className="text-[9px] uppercase tracking-widest text-[#888] mb-0.5">Target Role</p>
-                  <p className="font-bold text-[#111]">Software Engineer</p>
+                  <p className="font-bold text-[#111]">Software Engineer (Full Stack &amp; AI)</p>
                 </div>
 
                 <div className="bg-[#f4eee1] border border-[#111111]/20 px-3 py-2">
                   <p className="text-[9px] uppercase tracking-widest text-[#888] mb-0.5">Experience</p>
-                  <p className="font-bold text-[#111]">BRIDA Kota Semarang, Web Developer Intern</p>
+                  <p className="font-bold text-[#111]">PT Inosakti Teknologi Indonesia (Freelance)</p>
                 </div>
 
                 <div className="bg-[#f4eee1] border border-[#111111]/20 px-3 py-2">
@@ -155,14 +151,10 @@ export default function Hero() {
                   <p className="font-bold text-[#111]">Semarang, Central Java</p>
                 </div>
 
-                <div className="bg-[#f0fdf4] border border-[#15803d]/30 px-3 py-2">
-                  <p className="text-[9px] uppercase tracking-widest text-[#888] mb-0.5">Certification</p>
-                  <p className="font-bold text-[#15803d]">MTCNA Certified, 2026</p>
-                </div>
-
                 <div className="bg-[#f4eee1] border border-[#111111]/20 px-3 py-2">
                   <p className="text-[9px] uppercase tracking-widest text-[#888] mb-0.5">Work Setup</p>
-                  <p className="font-bold text-[#111]">On-site / Hybrid / Remote</p>
+                  {/* TODO-VERIFY: Confirm the work setup after May 2027. */}
+                  <p className="font-bold text-[#111]">Remote (part-time) / On-site or hybrid after May 2027</p>
                 </div>
               </div>
 

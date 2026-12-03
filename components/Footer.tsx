@@ -1,4 +1,4 @@
-import { PERSONAL_INFO } from "@/data/portfolio-data";
+import { PERSONAL_INFO } from "@/data/portfolio-content";
 import { ArrowUp } from "lucide-react";
 
 export default function Footer() {
